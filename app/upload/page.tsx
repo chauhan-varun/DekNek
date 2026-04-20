@@ -136,7 +136,7 @@ export default function UploadPage() {
                 <Label className="text-xs font-black uppercase tracking-widest text-muted-foreground ml-1">Category</Label>
                 <Select 
                   value={formData.category} 
-                  onValueChange={(val) => setFormData({ ...formData, category: val })}
+                  onValueChange={(val) => { if (val) setFormData({ ...formData, category: val }) }}
                 >
                   <SelectTrigger className="h-14 bg-background border-border rounded-2xl px-6 focus-visible:ring-primary/20 text-lg font-bold">
                     <SelectValue placeholder="Select a category" />
